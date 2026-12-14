@@ -1,5 +1,5 @@
 # 💫 About Me:
-I', currently studying as a bachelor's student in Vishwa Vishwani institute of systems and management 
+I'm, currently studying as a bachelor's student in Vishwa Vishwani institute of systems and management pursuing BS-CS Computer science
 
 
 ## 🌐 Socials:
